@@ -1,0 +1,38 @@
+# Data Mesh практика 2 — PostgreSQL как self-serve платформа (данные как продукт).
+#
+# Здесь нет озера: «домен = схема PostgreSQL», а документы = строки таблиц
+# (сотрудники, клиенты, заказы, счета, отгрузки). Всего их 230 — генерит
+# generator/generate.py. OpenMetadata подключается к этому PostgreSQL как к
+# источнику (openmetadata/docker-compose.yml) и строит каталог + lineage.
+#
+# Быстрый старт:
+#   docker compose up -d                 # поднять PostgreSQL (открыт всем на 5432)
+#   pip install -r generator/requirements.txt
+#   python3 generator/generate.py        # создать 5 схем и 230 документов
+#   docker compose -f openmetadata/docker-compose.yml up -d   # каталог + ингестия
+#
+# Логин/пароль: misis / misis (суперюзер, может создавать БД).
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: dm2-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: misis
+      POSTGRES_PASSWORD: misis
+      POSTGRES_DB: datamesh
+    # Слушать на всех интерфейсах — чтобы к ВМ могли подключаться студенты по внешнему IP.
+    command: ["postgres", "-c", "listen_addresses=*"]
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U misis -d datamesh"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+volumes:
+  pg-data:

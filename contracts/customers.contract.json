@@ -1,0 +1,99 @@
+{
+  "$schema": "https://schema.datamesh.misis/contract/v1",
+  "kind": "DataContract",
+  "apiVersion": "v3.1.0",
+  "id": "urn:datamesh:misis:crm:customers",
+  "name": "customers",
+  "version": "1.2.0",
+  "domain": "crm",
+  "description": "Единый справочник клиентов — общий data-продукт домена CRM.",
+  "product": {
+    "name": "customers",
+    "fullyQualifiedName": "crm.customers",
+    "owner": "Команда CRM (домен crm)",
+    "sla": {
+      "freshness": {
+        "description": "Данные обновляются не реже раза в сутки",
+        "value": "P1D",
+        "enforced": false
+      },
+      "availability": {
+        "description": "Доступность справочника",
+        "value": "99.5%",
+        "enforced": false
+      }
+    }
+  },
+  "schema": [
+    {
+      "name": "id",
+      "type": "integer",
+      "required": true,
+      "primary": true,
+      "description": "Суррогатный ключ клиента"
+    },
+    {
+      "name": "cust_code",
+      "type": "varchar(16)",
+      "required": true,
+      "unique": true,
+      "description": "Бизнес-код документа (CUS-0001…)"
+    },
+    {
+      "name": "company_name",
+      "type": "varchar(160)",
+      "required": true,
+      "description": "Наименование юридического лица"
+    },
+    {
+      "name": "industry",
+      "type": "varchar(40)",
+      "required": false,
+      "description": "Отрасль клиента"
+    },
+    {
+      "name": "city",
+      "type": "varchar(60)",
+      "required": false,
+      "description": "Город клиента"
+    },
+    {
+      "name": "account_manager_id",
+      "type": "integer",
+      "required": true,
+      "ref": "hr.employees.id",
+      "description": "Аккаунт-менеджер (кросс-доменная ссылка на домен HR)"
+    },
+    {
+      "name": "is_active",
+      "type": "boolean",
+      "required": true,
+      "description": "Признак активного клиента"
+    }
+  ],
+  "quality": [
+    {
+      "rule": "cust_code уникален и не пуст",
+      "type": "uniqueness",
+      "sql": "SELECT count(*) - count(DISTINCT cust_code) AS dups FROM crm.customers"
+    },
+    {
+      "rule": "company_name не пуст",
+      "type": "completeness",
+      "sql": "SELECT count(*) FROM crm.customers WHERE company_name IS NULL OR company_name = ''"
+    },
+    {
+      "rule": "account_manager_id ссылается на существующего сотрудника",
+      "type": "referential_integrity",
+      "sql": "SELECT count(*) FROM crm.customers c LEFT JOIN hr.employees e ON e.id = c.account_manager_id WHERE e.id IS NULL"
+    }
+  ],
+  "consumers": [
+    { "domain": "sales", "usage": "Заказы ссылаются на клиента (sales.orders.customer_id)" },
+    { "domain": "finance", "usage": "Скоринг и дебиторка по клиентам" }
+  ],
+  "contract_tests": {
+    "enabled": true,
+    "description": "Проверки прогоняются quality-probe из гайда (часть про data-контракт)."
+  }
+}

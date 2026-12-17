@@ -1,0 +1,7 @@
+# Runtime-данные OpenMetadata (bind-mount MySQL) — не коммитим
+openmetadata/docker-volume/
+
+# ОС / Python
+.DS_Store
+__pycache__/
+*.pyc

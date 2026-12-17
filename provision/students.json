@@ -1,0 +1,2018 @@
+[
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абатуров Никита",
+  "slug": "abaturov",
+  "password": "Misis2026!",
+  "pg_db": "abaturov",
+  "om_email": "abaturov@misis.ru",
+  "om_domain": "abaturov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абдуллаева Эльвира",
+  "slug": "abdullaeva",
+  "password": "Misis2026!",
+  "pg_db": "abdullaeva",
+  "om_email": "abdullaeva@misis.ru",
+  "om_domain": "abdullaeva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абдурахмонов Валижон",
+  "slug": "abdurakhmonov",
+  "password": "Misis2026!",
+  "pg_db": "abdurakhmonov",
+  "om_email": "abdurakhmonov@misis.ru",
+  "om_domain": "abdurakhmonov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абдурахмонов Валижон",
+  "slug": "abdurakhmonov2",
+  "password": "Misis2026!",
+  "pg_db": "abdurakhmonov2",
+  "om_email": "abdurakhmonov2@misis.ru",
+  "om_domain": "abdurakhmonov2"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абелян Галина",
+  "slug": "abelyan",
+  "password": "Misis2026!",
+  "pg_db": "abelyan",
+  "om_email": "abelyan@misis.ru",
+  "om_domain": "abelyan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абузагиров Богдан",
+  "slug": "abuzagirov",
+  "password": "Misis2026!",
+  "pg_db": "abuzagirov",
+  "om_email": "abuzagirov@misis.ru",
+  "om_domain": "abuzagirov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Абузов Глеб",
+  "slug": "abuzov",
+  "password": "Misis2026!",
+  "pg_db": "abuzov",
+  "om_email": "abuzov@misis.ru",
+  "om_domain": "abuzov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Адамоков Адам",
+  "slug": "adamokov",
+  "password": "Misis2026!",
+  "pg_db": "adamokov",
+  "om_email": "adamokov@misis.ru",
+  "om_domain": "adamokov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Алфёров Сергей",
+  "slug": "alferov",
+  "password": "Misis2026!",
+  "pg_db": "alferov",
+  "om_email": "alferov@misis.ru",
+  "om_domain": "alferov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Арюзин Никита",
+  "slug": "aryuzin",
+  "password": "Misis2026!",
+  "pg_db": "aryuzin",
+  "om_email": "aryuzin@misis.ru",
+  "om_domain": "aryuzin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Атряхин Сергей",
+  "slug": "atryakhin",
+  "password": "Misis2026!",
+  "pg_db": "atryakhin",
+  "om_email": "atryakhin@misis.ru",
+  "om_domain": "atryakhin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Афанасьева Арина",
+  "slug": "afanaseva",
+  "password": "Misis2026!",
+  "pg_db": "afanaseva",
+  "om_email": "afanaseva@misis.ru",
+  "om_domain": "afanaseva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ахмедова Лейла",
+  "slug": "akhmedova",
+  "password": "Misis2026!",
+  "pg_db": "akhmedova",
+  "om_email": "akhmedova@misis.ru",
+  "om_domain": "akhmedova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Базлов Кирилл",
+  "slug": "bazlov",
+  "password": "Misis2026!",
+  "pg_db": "bazlov",
+  "om_email": "bazlov@misis.ru",
+  "om_domain": "bazlov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Базырова Тамара",
+  "slug": "bazyrova",
+  "password": "Misis2026!",
+  "pg_db": "bazyrova",
+  "om_email": "bazyrova@misis.ru",
+  "om_domain": "bazyrova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бакунин Никита",
+  "slug": "bakunin",
+  "password": "Misis2026!",
+  "pg_db": "bakunin",
+  "om_email": "bakunin@misis.ru",
+  "om_domain": "bakunin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Баланов Артём",
+  "slug": "balanov",
+  "password": "Misis2026!",
+  "pg_db": "balanov",
+  "om_email": "balanov@misis.ru",
+  "om_domain": "balanov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Барателия Аида",
+  "slug": "barateliya",
+  "password": "Misis2026!",
+  "pg_db": "barateliya",
+  "om_email": "barateliya@misis.ru",
+  "om_domain": "barateliya"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Барышев Кирилл",
+  "slug": "baryshev",
+  "password": "Misis2026!",
+  "pg_db": "baryshev",
+  "om_email": "baryshev@misis.ru",
+  "om_domain": "baryshev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Батаев Семен",
+  "slug": "bataev",
+  "password": "Misis2026!",
+  "pg_db": "bataev",
+  "om_email": "bataev@misis.ru",
+  "om_domain": "bataev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бахров Антон",
+  "slug": "bakhrov",
+  "password": "Misis2026!",
+  "pg_db": "bakhrov",
+  "om_email": "bakhrov@misis.ru",
+  "om_domain": "bakhrov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бедердинов Антон",
+  "slug": "bederdinov",
+  "password": "Misis2026!",
+  "pg_db": "bederdinov",
+  "om_email": "bederdinov@misis.ru",
+  "om_domain": "bederdinov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Беледа Владислав",
+  "slug": "beleda",
+  "password": "Misis2026!",
+  "pg_db": "beleda",
+  "om_email": "beleda@misis.ru",
+  "om_domain": "beleda"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Белов Никита",
+  "slug": "belov",
+  "password": "Misis2026!",
+  "pg_db": "belov",
+  "om_email": "belov@misis.ru",
+  "om_domain": "belov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бикбулатова Динара",
+  "slug": "bikbulatova",
+  "password": "Misis2026!",
+  "pg_db": "bikbulatova",
+  "om_email": "bikbulatova@misis.ru",
+  "om_domain": "bikbulatova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Билец Никита",
+  "slug": "bilets",
+  "password": "Misis2026!",
+  "pg_db": "bilets",
+  "om_email": "bilets@misis.ru",
+  "om_domain": "bilets"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Богданович Ангелина",
+  "slug": "bogdanovich",
+  "password": "Misis2026!",
+  "pg_db": "bogdanovich",
+  "om_email": "bogdanovich@misis.ru",
+  "om_domain": "bogdanovich"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бодрова Александра",
+  "slug": "bodrova",
+  "password": "Misis2026!",
+  "pg_db": "bodrova",
+  "om_email": "bodrova@misis.ru",
+  "om_domain": "bodrova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бубнов Дмитрий",
+  "slug": "bubnov",
+  "password": "Misis2026!",
+  "pg_db": "bubnov",
+  "om_email": "bubnov@misis.ru",
+  "om_domain": "bubnov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Булаева Дарья",
+  "slug": "bulaeva",
+  "password": "Misis2026!",
+  "pg_db": "bulaeva",
+  "om_email": "bulaeva@misis.ru",
+  "om_domain": "bulaeva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Бут Иван",
+  "slug": "but",
+  "password": "Misis2026!",
+  "pg_db": "but",
+  "om_email": "but@misis.ru",
+  "om_domain": "but"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Васильев Павел",
+  "slug": "vasilev",
+  "password": "Misis2026!",
+  "pg_db": "vasilev",
+  "om_email": "vasilev@misis.ru",
+  "om_domain": "vasilev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Вдовин Никита",
+  "slug": "vdovin",
+  "password": "Misis2026!",
+  "pg_db": "vdovin",
+  "om_email": "vdovin@misis.ru",
+  "om_domain": "vdovin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Велиева Сабина",
+  "slug": "velieva",
+  "password": "Misis2026!",
+  "pg_db": "velieva",
+  "om_email": "velieva@misis.ru",
+  "om_domain": "velieva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Власов Григорий",
+  "slug": "vlasov",
+  "password": "Misis2026!",
+  "pg_db": "vlasov",
+  "om_email": "vlasov@misis.ru",
+  "om_domain": "vlasov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Власова Анна",
+  "slug": "vlasova",
+  "password": "Misis2026!",
+  "pg_db": "vlasova",
+  "om_email": "vlasova@misis.ru",
+  "om_domain": "vlasova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Влахно Дарья",
+  "slug": "vlakhno",
+  "password": "Misis2026!",
+  "pg_db": "vlakhno",
+  "om_email": "vlakhno@misis.ru",
+  "om_domain": "vlakhno"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Во Мань Линь",
+  "slug": "vo",
+  "password": "Misis2026!",
+  "pg_db": "vo",
+  "om_email": "vo@misis.ru",
+  "om_domain": "vo"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Воднев Даниил",
+  "slug": "vodnev",
+  "password": "Misis2026!",
+  "pg_db": "vodnev",
+  "om_email": "vodnev@misis.ru",
+  "om_domain": "vodnev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Волков Даниил",
+  "slug": "volkov",
+  "password": "Misis2026!",
+  "pg_db": "volkov",
+  "om_email": "volkov@misis.ru",
+  "om_domain": "volkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Вояга Даниил",
+  "slug": "voyaga",
+  "password": "Misis2026!",
+  "pg_db": "voyaga",
+  "om_email": "voyaga@misis.ru",
+  "om_domain": "voyaga"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Газарян Арутюн",
+  "slug": "gazaryan",
+  "password": "Misis2026!",
+  "pg_db": "gazaryan",
+  "om_email": "gazaryan@misis.ru",
+  "om_domain": "gazaryan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Гаркуша Матвей",
+  "slug": "garkusha",
+  "password": "Misis2026!",
+  "pg_db": "garkusha",
+  "om_email": "garkusha@misis.ru",
+  "om_domain": "garkusha"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Гатцинова Снежана",
+  "slug": "gattsinova",
+  "password": "Misis2026!",
+  "pg_db": "gattsinova",
+  "om_email": "gattsinova@misis.ru",
+  "om_domain": "gattsinova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Глазунова Полина",
+  "slug": "glazunova",
+  "password": "Misis2026!",
+  "pg_db": "glazunova",
+  "om_email": "glazunova@misis.ru",
+  "om_domain": "glazunova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Гончаров Елисей",
+  "slug": "goncharov",
+  "password": "Misis2026!",
+  "pg_db": "goncharov",
+  "om_email": "goncharov@misis.ru",
+  "om_domain": "goncharov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Горбачев Вадим",
+  "slug": "gorbachev",
+  "password": "Misis2026!",
+  "pg_db": "gorbachev",
+  "om_email": "gorbachev@misis.ru",
+  "om_domain": "gorbachev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Горин Георгий",
+  "slug": "gorin",
+  "password": "Misis2026!",
+  "pg_db": "gorin",
+  "om_email": "gorin@misis.ru",
+  "om_domain": "gorin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Граков Платон",
+  "slug": "grakov",
+  "password": "Misis2026!",
+  "pg_db": "grakov",
+  "om_email": "grakov@misis.ru",
+  "om_domain": "grakov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Грачев Ярослав",
+  "slug": "grachev",
+  "password": "Misis2026!",
+  "pg_db": "grachev",
+  "om_email": "grachev@misis.ru",
+  "om_domain": "grachev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Григорьев Владислав",
+  "slug": "grigorev",
+  "password": "Misis2026!",
+  "pg_db": "grigorev",
+  "om_email": "grigorev@misis.ru",
+  "om_domain": "grigorev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Грязнов Евгений",
+  "slug": "gryaznov",
+  "password": "Misis2026!",
+  "pg_db": "gryaznov",
+  "om_email": "gryaznov@misis.ru",
+  "om_domain": "gryaznov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Гукасян Валерий",
+  "slug": "gukasyan",
+  "password": "Misis2026!",
+  "pg_db": "gukasyan",
+  "om_email": "gukasyan@misis.ru",
+  "om_domain": "gukasyan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Гусев Дмитрий",
+  "slug": "gusev",
+  "password": "Misis2026!",
+  "pg_db": "gusev",
+  "om_email": "gusev@misis.ru",
+  "om_domain": "gusev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Давидзон Александра",
+  "slug": "davidzon",
+  "password": "Misis2026!",
+  "pg_db": "davidzon",
+  "om_email": "davidzon@misis.ru",
+  "om_domain": "davidzon"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Данзан Натыров",
+  "slug": "danzan",
+  "password": "Misis2026!",
+  "pg_db": "danzan",
+  "om_email": "danzan@misis.ru",
+  "om_domain": "danzan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Дорогов Дмитрий",
+  "slug": "dorogov",
+  "password": "Misis2026!",
+  "pg_db": "dorogov",
+  "om_email": "dorogov@misis.ru",
+  "om_domain": "dorogov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Дубинин Глеб",
+  "slug": "dubinin",
+  "password": "Misis2026!",
+  "pg_db": "dubinin",
+  "om_email": "dubinin@misis.ru",
+  "om_domain": "dubinin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Дубовой Андрей",
+  "slug": "dubovoy",
+  "password": "Misis2026!",
+  "pg_db": "dubovoy",
+  "om_email": "dubovoy@misis.ru",
+  "om_domain": "dubovoy"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Дургарян Арусяк",
+  "slug": "durgaryan",
+  "password": "Misis2026!",
+  "pg_db": "durgaryan",
+  "om_email": "durgaryan@misis.ru",
+  "om_domain": "durgaryan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Егор Даурцев",
+  "slug": "egor",
+  "password": "Misis2026!",
+  "pg_db": "egor",
+  "om_email": "egor@misis.ru",
+  "om_domain": "egor"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Елдашов Владислав",
+  "slug": "eldashov",
+  "password": "Misis2026!",
+  "pg_db": "eldashov",
+  "om_email": "eldashov@misis.ru",
+  "om_domain": "eldashov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Емельянов Александр",
+  "slug": "emelyanov",
+  "password": "Misis2026!",
+  "pg_db": "emelyanov",
+  "om_email": "emelyanov@misis.ru",
+  "om_domain": "emelyanov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Жеменик Александр",
+  "slug": "zhemenik",
+  "password": "Misis2026!",
+  "pg_db": "zhemenik",
+  "om_email": "zhemenik@misis.ru",
+  "om_domain": "zhemenik"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Заварыкина Татьяна",
+  "slug": "zavarykina",
+  "password": "Misis2026!",
+  "pg_db": "zavarykina",
+  "om_email": "zavarykina@misis.ru",
+  "om_domain": "zavarykina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Закарян Эмма",
+  "slug": "zakaryan",
+  "password": "Misis2026!",
+  "pg_db": "zakaryan",
+  "om_email": "zakaryan@misis.ru",
+  "om_domain": "zakaryan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Зобова Ксения",
+  "slug": "zobova",
+  "password": "Misis2026!",
+  "pg_db": "zobova",
+  "om_email": "zobova@misis.ru",
+  "om_domain": "zobova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Зозуля Арина",
+  "slug": "zozulya",
+  "password": "Misis2026!",
+  "pg_db": "zozulya",
+  "om_email": "zozulya@misis.ru",
+  "om_domain": "zozulya"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Зорин Максим",
+  "slug": "zorin",
+  "password": "Misis2026!",
+  "pg_db": "zorin",
+  "om_email": "zorin@misis.ru",
+  "om_domain": "zorin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Зубалов Владимир",
+  "slug": "zubalov",
+  "password": "Misis2026!",
+  "pg_db": "zubalov",
+  "om_email": "zubalov@misis.ru",
+  "om_domain": "zubalov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Зуева Алиса",
+  "slug": "zueva",
+  "password": "Misis2026!",
+  "pg_db": "zueva",
+  "om_email": "zueva@misis.ru",
+  "om_domain": "zueva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Иванищев Кирилл",
+  "slug": "ivanishchev",
+  "password": "Misis2026!",
+  "pg_db": "ivanishchev",
+  "om_email": "ivanishchev@misis.ru",
+  "om_domain": "ivanishchev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Иванова Анна",
+  "slug": "ivanova",
+  "password": "Misis2026!",
+  "pg_db": "ivanova",
+  "om_email": "ivanova@misis.ru",
+  "om_domain": "ivanova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Иванчиков Евгений",
+  "slug": "ivanchikov",
+  "password": "Misis2026!",
+  "pg_db": "ivanchikov",
+  "om_email": "ivanchikov@misis.ru",
+  "om_domain": "ivanchikov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ившин Арсений",
+  "slug": "ivshin",
+  "password": "Misis2026!",
+  "pg_db": "ivshin",
+  "om_email": "ivshin@misis.ru",
+  "om_domain": "ivshin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Иордан Дима",
+  "slug": "iordan",
+  "password": "Misis2026!",
+  "pg_db": "iordan",
+  "om_email": "iordan@misis.ru",
+  "om_domain": "iordan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Исаев Александр",
+  "slug": "isaev",
+  "password": "Misis2026!",
+  "pg_db": "isaev",
+  "om_email": "isaev@misis.ru",
+  "om_domain": "isaev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кабанов Дима",
+  "slug": "kabanov",
+  "password": "Misis2026!",
+  "pg_db": "kabanov",
+  "om_email": "kabanov@misis.ru",
+  "om_domain": "kabanov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Каверина Мария",
+  "slug": "kaverina",
+  "password": "Misis2026!",
+  "pg_db": "kaverina",
+  "om_email": "kaverina@misis.ru",
+  "om_domain": "kaverina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кадыров Артур",
+  "slug": "kadyrov",
+  "password": "Misis2026!",
+  "pg_db": "kadyrov",
+  "om_email": "kadyrov@misis.ru",
+  "om_domain": "kadyrov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Калина Дарья",
+  "slug": "kalina",
+  "password": "Misis2026!",
+  "pg_db": "kalina",
+  "om_email": "kalina@misis.ru",
+  "om_domain": "kalina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Камынин Алексей",
+  "slug": "kamynin",
+  "password": "Misis2026!",
+  "pg_db": "kamynin",
+  "om_email": "kamynin@misis.ru",
+  "om_domain": "kamynin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Караваев Петр",
+  "slug": "karavaev",
+  "password": "Misis2026!",
+  "pg_db": "karavaev",
+  "om_email": "karavaev@misis.ru",
+  "om_domain": "karavaev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Карам Хамза",
+  "slug": "karam",
+  "password": "Misis2026!",
+  "pg_db": "karam",
+  "om_email": "karam@misis.ru",
+  "om_domain": "karam"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Карасев Тимофей",
+  "slug": "karasev",
+  "password": "Misis2026!",
+  "pg_db": "karasev",
+  "om_email": "karasev@misis.ru",
+  "om_domain": "karasev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Карпухина Виктория",
+  "slug": "karpukhina",
+  "password": "Misis2026!",
+  "pg_db": "karpukhina",
+  "om_email": "karpukhina@misis.ru",
+  "om_domain": "karpukhina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Козлова Виктория",
+  "slug": "kozlova",
+  "password": "Misis2026!",
+  "pg_db": "kozlova",
+  "om_email": "kozlova@misis.ru",
+  "om_domain": "kozlova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Константинов Иван",
+  "slug": "konstantinov",
+  "password": "Misis2026!",
+  "pg_db": "konstantinov",
+  "om_email": "konstantinov@misis.ru",
+  "om_domain": "konstantinov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Конюхова Нина",
+  "slug": "konyukhova",
+  "password": "Misis2026!",
+  "pg_db": "konyukhova",
+  "om_email": "konyukhova@misis.ru",
+  "om_domain": "konyukhova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Коростелев Никита",
+  "slug": "korostelev",
+  "password": "Misis2026!",
+  "pg_db": "korostelev",
+  "om_email": "korostelev@misis.ru",
+  "om_domain": "korostelev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Коротаев Вадим",
+  "slug": "korotaev",
+  "password": "Misis2026!",
+  "pg_db": "korotaev",
+  "om_email": "korotaev@misis.ru",
+  "om_domain": "korotaev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Косачев Егор",
+  "slug": "kosachev",
+  "password": "Misis2026!",
+  "pg_db": "kosachev",
+  "om_email": "kosachev@misis.ru",
+  "om_domain": "kosachev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Котяева Арина",
+  "slug": "kotyaeva",
+  "password": "Misis2026!",
+  "pg_db": "kotyaeva",
+  "om_email": "kotyaeva@misis.ru",
+  "om_domain": "kotyaeva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кошмин Сергей",
+  "slug": "koshmin",
+  "password": "Misis2026!",
+  "pg_db": "koshmin",
+  "om_email": "koshmin@misis.ru",
+  "om_domain": "koshmin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кривонос Никита",
+  "slug": "krivonos",
+  "password": "Misis2026!",
+  "pg_db": "krivonos",
+  "om_email": "krivonos@misis.ru",
+  "om_domain": "krivonos"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Крылов Александр",
+  "slug": "krylov",
+  "password": "Misis2026!",
+  "pg_db": "krylov",
+  "om_email": "krylov@misis.ru",
+  "om_domain": "krylov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кряжев Дмитрий",
+  "slug": "kryazhev",
+  "password": "Misis2026!",
+  "pg_db": "kryazhev",
+  "om_email": "kryazhev@misis.ru",
+  "om_domain": "kryazhev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кузнецов Иван",
+  "slug": "kuznetsov",
+  "password": "Misis2026!",
+  "pg_db": "kuznetsov",
+  "om_email": "kuznetsov@misis.ru",
+  "om_domain": "kuznetsov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Кулагин Александр",
+  "slug": "kulagin",
+  "password": "Misis2026!",
+  "pg_db": "kulagin",
+  "om_email": "kulagin@misis.ru",
+  "om_domain": "kulagin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Куличков Влад",
+  "slug": "kulichkov",
+  "password": "Misis2026!",
+  "pg_db": "kulichkov",
+  "om_email": "kulichkov@misis.ru",
+  "om_domain": "kulichkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Курбонов Истам",
+  "slug": "kurbonov",
+  "password": "Misis2026!",
+  "pg_db": "kurbonov",
+  "om_email": "kurbonov@misis.ru",
+  "om_domain": "kurbonov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лавров Виктор",
+  "slug": "lavrov",
+  "password": "Misis2026!",
+  "pg_db": "lavrov",
+  "om_email": "lavrov@misis.ru",
+  "om_domain": "lavrov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ладыгин Максим",
+  "slug": "ladygin",
+  "password": "Misis2026!",
+  "pg_db": "ladygin",
+  "om_email": "ladygin@misis.ru",
+  "om_domain": "ladygin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лапко Роман",
+  "slug": "lapko",
+  "password": "Misis2026!",
+  "pg_db": "lapko",
+  "om_email": "lapko@misis.ru",
+  "om_domain": "lapko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лебедев Артур",
+  "slug": "lebedev",
+  "password": "Misis2026!",
+  "pg_db": "lebedev",
+  "om_email": "lebedev@misis.ru",
+  "om_domain": "lebedev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Левченков Артемий",
+  "slug": "levchenkov",
+  "password": "Misis2026!",
+  "pg_db": "levchenkov",
+  "om_email": "levchenkov@misis.ru",
+  "om_domain": "levchenkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лейлакстан Христамрирадос",
+  "slug": "leylakstan",
+  "password": "Misis2026!",
+  "pg_db": "leylakstan",
+  "om_email": "leylakstan@misis.ru",
+  "om_domain": "leylakstan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лизинов Алтан",
+  "slug": "lizinov",
+  "password": "Misis2026!",
+  "pg_db": "lizinov",
+  "om_email": "lizinov@misis.ru",
+  "om_domain": "lizinov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лоскутова Валерия",
+  "slug": "loskutova",
+  "password": "Misis2026!",
+  "pg_db": "loskutova",
+  "om_email": "loskutova@misis.ru",
+  "om_domain": "loskutova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лошкарева Юлия",
+  "slug": "loshkareva",
+  "password": "Misis2026!",
+  "pg_db": "loshkareva",
+  "om_email": "loshkareva@misis.ru",
+  "om_domain": "loshkareva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Лукьяненко Всеволод",
+  "slug": "lukyanenko",
+  "password": "Misis2026!",
+  "pg_db": "lukyanenko",
+  "om_email": "lukyanenko@misis.ru",
+  "om_domain": "lukyanenko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Макарова Маша",
+  "slug": "makarova",
+  "password": "Misis2026!",
+  "pg_db": "makarova",
+  "om_email": "makarova@misis.ru",
+  "om_domain": "makarova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Малыгин Степан",
+  "slug": "malygin",
+  "password": "Misis2026!",
+  "pg_db": "malygin",
+  "om_email": "malygin@misis.ru",
+  "om_domain": "malygin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Мамий Самир",
+  "slug": "mamiy",
+  "password": "Misis2026!",
+  "pg_db": "mamiy",
+  "om_email": "mamiy@misis.ru",
+  "om_domain": "mamiy"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Мамонтов Иван",
+  "slug": "mamontov",
+  "password": "Misis2026!",
+  "pg_db": "mamontov",
+  "om_email": "mamontov@misis.ru",
+  "om_domain": "mamontov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Манько Платон",
+  "slug": "manko",
+  "password": "Misis2026!",
+  "pg_db": "manko",
+  "om_email": "manko@misis.ru",
+  "om_domain": "manko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Маркушин Владислав",
+  "slug": "markushin",
+  "password": "Misis2026!",
+  "pg_db": "markushin",
+  "om_email": "markushin@misis.ru",
+  "om_domain": "markushin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Мартинсон Диана",
+  "slug": "martinson",
+  "password": "Misis2026!",
+  "pg_db": "martinson",
+  "om_email": "martinson@misis.ru",
+  "om_domain": "martinson"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Масалимов Тагир",
+  "slug": "masalimov",
+  "password": "Misis2026!",
+  "pg_db": "masalimov",
+  "om_email": "masalimov@misis.ru",
+  "om_domain": "masalimov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Мелихов Артем",
+  "slug": "melikhov",
+  "password": "Misis2026!",
+  "pg_db": "melikhov",
+  "om_email": "melikhov@misis.ru",
+  "om_domain": "melikhov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Миловидов Андрей",
+  "slug": "milovidov",
+  "password": "Misis2026!",
+  "pg_db": "milovidov",
+  "om_email": "milovidov@misis.ru",
+  "om_domain": "milovidov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Михайлов Андрей",
+  "slug": "mikhaylov",
+  "password": "Misis2026!",
+  "pg_db": "mikhaylov",
+  "om_email": "mikhaylov@misis.ru",
+  "om_domain": "mikhaylov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Мовсесян Карина",
+  "slug": "movsesyan",
+  "password": "Misis2026!",
+  "pg_db": "movsesyan",
+  "om_email": "movsesyan@misis.ru",
+  "om_domain": "movsesyan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Мухин Глеб",
+  "slug": "mukhin",
+  "password": "Misis2026!",
+  "pg_db": "mukhin",
+  "om_email": "mukhin@misis.ru",
+  "om_domain": "mukhin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Назарова Настя",
+  "slug": "nazarova",
+  "password": "Misis2026!",
+  "pg_db": "nazarova",
+  "om_email": "nazarova@misis.ru",
+  "om_domain": "nazarova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Наумов Владимир",
+  "slug": "naumov",
+  "password": "Misis2026!",
+  "pg_db": "naumov",
+  "om_email": "naumov@misis.ru",
+  "om_domain": "naumov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Недопекина Анна",
+  "slug": "nedopekina",
+  "password": "Misis2026!",
+  "pg_db": "nedopekina",
+  "om_email": "nedopekina@misis.ru",
+  "om_domain": "nedopekina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Нечепорук Елисей",
+  "slug": "necheporuk",
+  "password": "Misis2026!",
+  "pg_db": "necheporuk",
+  "om_email": "necheporuk@misis.ru",
+  "om_domain": "necheporuk"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ницветова Полина",
+  "slug": "nitsvetova",
+  "password": "Misis2026!",
+  "pg_db": "nitsvetova",
+  "om_email": "nitsvetova@misis.ru",
+  "om_domain": "nitsvetova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ноздрин Вадим",
+  "slug": "nozdrin",
+  "password": "Misis2026!",
+  "pg_db": "nozdrin",
+  "om_email": "nozdrin@misis.ru",
+  "om_domain": "nozdrin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Носов Евгений",
+  "slug": "nosov",
+  "password": "Misis2026!",
+  "pg_db": "nosov",
+  "om_email": "nosov@misis.ru",
+  "om_domain": "nosov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ньясими Кен",
+  "slug": "nyasimi",
+  "password": "Misis2026!",
+  "pg_db": "nyasimi",
+  "om_email": "nyasimi@misis.ru",
+  "om_domain": "nyasimi"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Обрезков Андрей",
+  "slug": "obrezkov",
+  "password": "Misis2026!",
+  "pg_db": "obrezkov",
+  "om_email": "obrezkov@misis.ru",
+  "om_domain": "obrezkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Оливеира Лэонарду Амброзиу де",
+  "slug": "oliveira",
+  "password": "Misis2026!",
+  "pg_db": "oliveira",
+  "om_email": "oliveira@misis.ru",
+  "om_domain": "oliveira"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Оливейра Леонардо Амброзиу де",
+  "slug": "oliveyra",
+  "password": "Misis2026!",
+  "pg_db": "oliveyra",
+  "om_email": "oliveyra@misis.ru",
+  "om_domain": "oliveyra"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Оробинский Дмитрий",
+  "slug": "orobinskiy",
+  "password": "Misis2026!",
+  "pg_db": "orobinskiy",
+  "om_email": "orobinskiy@misis.ru",
+  "om_domain": "orobinskiy"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Отрадинский Иван",
+  "slug": "otradinskiy",
+  "password": "Misis2026!",
+  "pg_db": "otradinskiy",
+  "om_email": "otradinskiy@misis.ru",
+  "om_domain": "otradinskiy"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Охременко Владислав",
+  "slug": "okhremenko",
+  "password": "Misis2026!",
+  "pg_db": "okhremenko",
+  "om_email": "okhremenko@misis.ru",
+  "om_domain": "okhremenko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Павлова Соня",
+  "slug": "pavlova",
+  "password": "Misis2026!",
+  "pg_db": "pavlova",
+  "om_email": "pavlova@misis.ru",
+  "om_domain": "pavlova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Парфенова Валерия",
+  "slug": "parfenova",
+  "password": "Misis2026!",
+  "pg_db": "parfenova",
+  "om_email": "parfenova@misis.ru",
+  "om_domain": "parfenova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Пашков Руслан",
+  "slug": "pashkov",
+  "password": "Misis2026!",
+  "pg_db": "pashkov",
+  "om_email": "pashkov@misis.ru",
+  "om_domain": "pashkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Перфилов Артем",
+  "slug": "perfilov",
+  "password": "Misis2026!",
+  "pg_db": "perfilov",
+  "om_email": "perfilov@misis.ru",
+  "om_domain": "perfilov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Петинов Демид",
+  "slug": "petinov",
+  "password": "Misis2026!",
+  "pg_db": "petinov",
+  "om_email": "petinov@misis.ru",
+  "om_domain": "petinov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Петренко Вячеслав",
+  "slug": "petrenko",
+  "password": "Misis2026!",
+  "pg_db": "petrenko",
+  "om_email": "petrenko@misis.ru",
+  "om_domain": "petrenko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Петрова Дарья",
+  "slug": "petrova",
+  "password": "Misis2026!",
+  "pg_db": "petrova",
+  "om_email": "petrova@misis.ru",
+  "om_domain": "petrova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Пинякина Виктория",
+  "slug": "pinyakina",
+  "password": "Misis2026!",
+  "pg_db": "pinyakina",
+  "om_email": "pinyakina@misis.ru",
+  "om_domain": "pinyakina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Писков Макар",
+  "slug": "piskov",
+  "password": "Misis2026!",
+  "pg_db": "piskov",
+  "om_email": "piskov@misis.ru",
+  "om_domain": "piskov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Пищулина Анна",
+  "slug": "pishchulina",
+  "password": "Misis2026!",
+  "pg_db": "pishchulina",
+  "om_email": "pishchulina@misis.ru",
+  "om_domain": "pishchulina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Полковников Максим",
+  "slug": "polkovnikov",
+  "password": "Misis2026!",
+  "pg_db": "polkovnikov",
+  "om_email": "polkovnikov@misis.ru",
+  "om_domain": "polkovnikov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Попов Архип",
+  "slug": "popov",
+  "password": "Misis2026!",
+  "pg_db": "popov",
+  "om_email": "popov@misis.ru",
+  "om_domain": "popov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Попов Никита",
+  "slug": "popov2",
+  "password": "Misis2026!",
+  "pg_db": "popov2",
+  "om_email": "popov2@misis.ru",
+  "om_domain": "popov2"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Попова Софья",
+  "slug": "popova",
+  "password": "Misis2026!",
+  "pg_db": "popova",
+  "om_email": "popova@misis.ru",
+  "om_domain": "popova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Порфирьев Глеб",
+  "slug": "porfirev",
+  "password": "Misis2026!",
+  "pg_db": "porfirev",
+  "om_email": "porfirev@misis.ru",
+  "om_domain": "porfirev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Потрикеев Андрей",
+  "slug": "potrikeev",
+  "password": "Misis2026!",
+  "pg_db": "potrikeev",
+  "om_email": "potrikeev@misis.ru",
+  "om_domain": "potrikeev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Проскуряков Алексей",
+  "slug": "proskuryakov",
+  "password": "Misis2026!",
+  "pg_db": "proskuryakov",
+  "om_email": "proskuryakov@misis.ru",
+  "om_domain": "proskuryakov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Радаев Даниил",
+  "slug": "radaev",
+  "password": "Misis2026!",
+  "pg_db": "radaev",
+  "om_email": "radaev@misis.ru",
+  "om_domain": "radaev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Радуль Неманя",
+  "slug": "radul",
+  "password": "Misis2026!",
+  "pg_db": "radul",
+  "om_email": "radul@misis.ru",
+  "om_domain": "radul"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ровнягина Марина",
+  "slug": "rovnyagina",
+  "password": "Misis2026!",
+  "pg_db": "rovnyagina",
+  "om_email": "rovnyagina@misis.ru",
+  "om_domain": "rovnyagina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рочев Егор",
+  "slug": "rochev",
+  "password": "Misis2026!",
+  "pg_db": "rochev",
+  "om_email": "rochev@misis.ru",
+  "om_domain": "rochev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рубан Иван",
+  "slug": "ruban",
+  "password": "Misis2026!",
+  "pg_db": "ruban",
+  "om_email": "ruban@misis.ru",
+  "om_domain": "ruban"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Руманова Анна",
+  "slug": "rumanova",
+  "password": "Misis2026!",
+  "pg_db": "rumanova",
+  "om_email": "rumanova@misis.ru",
+  "om_domain": "rumanova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рыбаков Александр",
+  "slug": "rybakov",
+  "password": "Misis2026!",
+  "pg_db": "rybakov",
+  "om_email": "rybakov@misis.ru",
+  "om_domain": "rybakov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рыбаков Виктор",
+  "slug": "rybakov2",
+  "password": "Misis2026!",
+  "pg_db": "rybakov2",
+  "om_email": "rybakov2@misis.ru",
+  "om_domain": "rybakov2"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рыбаков Михаил",
+  "slug": "rybakov3",
+  "password": "Misis2026!",
+  "pg_db": "rybakov3",
+  "om_email": "rybakov3@misis.ru",
+  "om_domain": "rybakov3"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рыбалко Лев",
+  "slug": "rybalko",
+  "password": "Misis2026!",
+  "pg_db": "rybalko",
+  "om_email": "rybalko@misis.ru",
+  "om_domain": "rybalko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рыжкевич Мария",
+  "slug": "ryzhkevich",
+  "password": "Misis2026!",
+  "pg_db": "ryzhkevich",
+  "om_email": "ryzhkevich@misis.ru",
+  "om_domain": "ryzhkevich"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рыжков Леонид",
+  "slug": "ryzhkov",
+  "password": "Misis2026!",
+  "pg_db": "ryzhkov",
+  "om_email": "ryzhkov@misis.ru",
+  "om_domain": "ryzhkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Рязанцев Данил",
+  "slug": "ryazantsev",
+  "password": "Misis2026!",
+  "pg_db": "ryazantsev",
+  "om_email": "ryazantsev@misis.ru",
+  "om_domain": "ryazantsev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Савин Иван",
+  "slug": "savin",
+  "password": "Misis2026!",
+  "pg_db": "savin",
+  "om_email": "savin@misis.ru",
+  "om_domain": "savin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Салихов Альберт",
+  "slug": "salikhov",
+  "password": "Misis2026!",
+  "pg_db": "salikhov",
+  "om_email": "salikhov@misis.ru",
+  "om_domain": "salikhov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Самсонник Кирилл",
+  "slug": "samsonnik",
+  "password": "Misis2026!",
+  "pg_db": "samsonnik",
+  "om_email": "samsonnik@misis.ru",
+  "om_domain": "samsonnik"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Саралидзе София",
+  "slug": "saralidze",
+  "password": "Misis2026!",
+  "pg_db": "saralidze",
+  "om_email": "saralidze@misis.ru",
+  "om_domain": "saralidze"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Северюхина Полина",
+  "slug": "severyukhina",
+  "password": "Misis2026!",
+  "pg_db": "severyukhina",
+  "om_email": "severyukhina@misis.ru",
+  "om_domain": "severyukhina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Седова Кристина",
+  "slug": "sedova",
+  "password": "Misis2026!",
+  "pg_db": "sedova",
+  "om_email": "sedova@misis.ru",
+  "om_domain": "sedova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Семенов Денис",
+  "slug": "semenov",
+  "password": "Misis2026!",
+  "pg_db": "semenov",
+  "om_email": "semenov@misis.ru",
+  "om_domain": "semenov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Семёнов Илья",
+  "slug": "semenov2",
+  "password": "Misis2026!",
+  "pg_db": "semenov2",
+  "om_email": "semenov2@misis.ru",
+  "om_domain": "semenov2"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Сивков Саша",
+  "slug": "sivkov",
+  "password": "Misis2026!",
+  "pg_db": "sivkov",
+  "om_email": "sivkov@misis.ru",
+  "om_domain": "sivkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Смирнов Владимир",
+  "slug": "smirnov",
+  "password": "Misis2026!",
+  "pg_db": "smirnov",
+  "om_email": "smirnov@misis.ru",
+  "om_domain": "smirnov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Соломахина Екатерина",
+  "slug": "solomakhina",
+  "password": "Misis2026!",
+  "pg_db": "solomakhina",
+  "om_email": "solomakhina@misis.ru",
+  "om_domain": "solomakhina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Степанова Полина",
+  "slug": "stepanova",
+  "password": "Misis2026!",
+  "pg_db": "stepanova",
+  "om_email": "stepanova@misis.ru",
+  "om_domain": "stepanova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Степанова Самира",
+  "slug": "stepanova2",
+  "password": "Misis2026!",
+  "pg_db": "stepanova2",
+  "om_email": "stepanova2@misis.ru",
+  "om_domain": "stepanova2"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Сырцов Игорь",
+  "slug": "syrtsov",
+  "password": "Misis2026!",
+  "pg_db": "syrtsov",
+  "om_email": "syrtsov@misis.ru",
+  "om_domain": "syrtsov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Сырчикова Дарья",
+  "slug": "syrchikova",
+  "password": "Misis2026!",
+  "pg_db": "syrchikova",
+  "om_email": "syrchikova@misis.ru",
+  "om_domain": "syrchikova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Тарасов Глеб",
+  "slug": "tarasov",
+  "password": "Misis2026!",
+  "pg_db": "tarasov",
+  "om_email": "tarasov@misis.ru",
+  "om_domain": "tarasov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Терентьев Олег",
+  "slug": "terentev",
+  "password": "Misis2026!",
+  "pg_db": "terentev",
+  "om_email": "terentev@misis.ru",
+  "om_domain": "terentev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Тимин Артём",
+  "slug": "timin",
+  "password": "Misis2026!",
+  "pg_db": "timin",
+  "om_email": "timin@misis.ru",
+  "om_domain": "timin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Тимофеев Тимур",
+  "slug": "timofeev",
+  "password": "Misis2026!",
+  "pg_db": "timofeev",
+  "om_email": "timofeev@misis.ru",
+  "om_domain": "timofeev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Тихонов Дмитрий",
+  "slug": "tikhonov",
+  "password": "Misis2026!",
+  "pg_db": "tikhonov",
+  "om_email": "tikhonov@misis.ru",
+  "om_domain": "tikhonov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ткачева Мария",
+  "slug": "tkacheva",
+  "password": "Misis2026!",
+  "pg_db": "tkacheva",
+  "om_email": "tkacheva@misis.ru",
+  "om_domain": "tkacheva"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Толмачев Михаил",
+  "slug": "tolmachev",
+  "password": "Misis2026!",
+  "pg_db": "tolmachev",
+  "om_email": "tolmachev@misis.ru",
+  "om_domain": "tolmachev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Томачинский Артём",
+  "slug": "tomachinskiy",
+  "password": "Misis2026!",
+  "pg_db": "tomachinskiy",
+  "om_email": "tomachinskiy@misis.ru",
+  "om_domain": "tomachinskiy"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Тремаскин Алексей",
+  "slug": "tremaskin",
+  "password": "Misis2026!",
+  "pg_db": "tremaskin",
+  "om_email": "tremaskin@misis.ru",
+  "om_domain": "tremaskin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Трушков Глеб",
+  "slug": "trushkov",
+  "password": "Misis2026!",
+  "pg_db": "trushkov",
+  "om_email": "trushkov@misis.ru",
+  "om_domain": "trushkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Тушинов Галсан",
+  "slug": "tushinov",
+  "password": "Misis2026!",
+  "pg_db": "tushinov",
+  "om_email": "tushinov@misis.ru",
+  "om_domain": "tushinov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Уваров Максим",
+  "slug": "uvarov",
+  "password": "Misis2026!",
+  "pg_db": "uvarov",
+  "om_email": "uvarov@misis.ru",
+  "om_domain": "uvarov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Улагашев Айман",
+  "slug": "ulagashev",
+  "password": "Misis2026!",
+  "pg_db": "ulagashev",
+  "om_email": "ulagashev@misis.ru",
+  "om_domain": "ulagashev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Усманов Ильдар",
+  "slug": "usmanov",
+  "password": "Misis2026!",
+  "pg_db": "usmanov",
+  "om_email": "usmanov@misis.ru",
+  "om_domain": "usmanov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Фазлыев Эрик",
+  "slug": "fazlyev",
+  "password": "Misis2026!",
+  "pg_db": "fazlyev",
+  "om_email": "fazlyev@misis.ru",
+  "om_domain": "fazlyev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Файзулина Полина",
+  "slug": "fayzulina",
+  "password": "Misis2026!",
+  "pg_db": "fayzulina",
+  "om_email": "fayzulina@misis.ru",
+  "om_domain": "fayzulina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Хабарова Вика",
+  "slug": "khabarova",
+  "password": "Misis2026!",
+  "pg_db": "khabarova",
+  "om_email": "khabarova@misis.ru",
+  "om_domain": "khabarova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Харитонов Всеволод",
+  "slug": "kharitonov",
+  "password": "Misis2026!",
+  "pg_db": "kharitonov",
+  "om_email": "kharitonov@misis.ru",
+  "om_domain": "kharitonov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Храмкова Юлия",
+  "slug": "khramkova",
+  "password": "Misis2026!",
+  "pg_db": "khramkova",
+  "om_email": "khramkova@misis.ru",
+  "om_domain": "khramkova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Царукян Энрике",
+  "slug": "tsarukyan",
+  "password": "Misis2026!",
+  "pg_db": "tsarukyan",
+  "om_email": "tsarukyan@misis.ru",
+  "om_domain": "tsarukyan"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Чашко Владимир",
+  "slug": "chashko",
+  "password": "Misis2026!",
+  "pg_db": "chashko",
+  "om_email": "chashko@misis.ru",
+  "om_domain": "chashko"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Чекалина Виктория",
+  "slug": "chekalina",
+  "password": "Misis2026!",
+  "pg_db": "chekalina",
+  "om_email": "chekalina@misis.ru",
+  "om_domain": "chekalina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Черечуев Артем",
+  "slug": "cherechuev",
+  "password": "Misis2026!",
+  "pg_db": "cherechuev",
+  "om_email": "cherechuev@misis.ru",
+  "om_domain": "cherechuev"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Чернопрудова Ксения",
+  "slug": "chernoprudova",
+  "password": "Misis2026!",
+  "pg_db": "chernoprudova",
+  "om_email": "chernoprudova@misis.ru",
+  "om_domain": "chernoprudova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Черных Ярослав",
+  "slug": "chernykh",
+  "password": "Misis2026!",
+  "pg_db": "chernykh",
+  "om_email": "chernykh@misis.ru",
+  "om_domain": "chernykh"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Чечётин Валерий",
+  "slug": "chechetin",
+  "password": "Misis2026!",
+  "pg_db": "chechetin",
+  "om_email": "chechetin@misis.ru",
+  "om_domain": "chechetin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Чиркова Екатерина",
+  "slug": "chirkova",
+  "password": "Misis2026!",
+  "pg_db": "chirkova",
+  "om_email": "chirkova@misis.ru",
+  "om_domain": "chirkova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Чупрова Ася",
+  "slug": "chuprova",
+  "password": "Misis2026!",
+  "pg_db": "chuprova",
+  "om_email": "chuprova@misis.ru",
+  "om_domain": "chuprova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шарапова Вероника",
+  "slug": "sharapova",
+  "password": "Misis2026!",
+  "pg_db": "sharapova",
+  "om_email": "sharapova@misis.ru",
+  "om_domain": "sharapova"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шафиков Руслан",
+  "slug": "shafikov",
+  "password": "Misis2026!",
+  "pg_db": "shafikov",
+  "om_email": "shafikov@misis.ru",
+  "om_domain": "shafikov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шеина Полина",
+  "slug": "sheina",
+  "password": "Misis2026!",
+  "pg_db": "sheina",
+  "om_email": "sheina@misis.ru",
+  "om_domain": "sheina"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шеранов Александр",
+  "slug": "sheranov",
+  "password": "Misis2026!",
+  "pg_db": "sheranov",
+  "om_email": "sheranov@misis.ru",
+  "om_domain": "sheranov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шилов Артём",
+  "slug": "shilov",
+  "password": "Misis2026!",
+  "pg_db": "shilov",
+  "om_email": "shilov@misis.ru",
+  "om_domain": "shilov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ширков Стёпа",
+  "slug": "shirkov",
+  "password": "Misis2026!",
+  "pg_db": "shirkov",
+  "om_email": "shirkov@misis.ru",
+  "om_domain": "shirkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Штомпель Даниил",
+  "slug": "shtompel",
+  "password": "Misis2026!",
+  "pg_db": "shtompel",
+  "om_email": "shtompel@misis.ru",
+  "om_domain": "shtompel"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шульга Иван",
+  "slug": "shulga",
+  "password": "Misis2026!",
+  "pg_db": "shulga",
+  "om_email": "shulga@misis.ru",
+  "om_domain": "shulga"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Шуляковская Анастасия",
+  "slug": "shulyakovskaya",
+  "password": "Misis2026!",
+  "pg_db": "shulyakovskaya",
+  "om_email": "shulyakovskaya@misis.ru",
+  "om_domain": "shulyakovskaya"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Щегольков Климентий",
+  "slug": "shchegolkov",
+  "password": "Misis2026!",
+  "pg_db": "shchegolkov",
+  "om_email": "shchegolkov@misis.ru",
+  "om_domain": "shchegolkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Юрков Сергей",
+  "slug": "yurkov",
+  "password": "Misis2026!",
+  "pg_db": "yurkov",
+  "om_email": "yurkov@misis.ru",
+  "om_domain": "yurkov"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Ягодкин Максим",
+  "slug": "yagodkin",
+  "password": "Misis2026!",
+  "pg_db": "yagodkin",
+  "om_email": "yagodkin@misis.ru",
+  "om_domain": "yagodkin"
+ },
+ {
+  "group": "ОТИ-11",
+  "fullname": "Якупова Нелли",
+  "slug": "yakupova",
+  "password": "Misis2026!",
+  "pg_db": "yakupova",
+  "om_email": "yakupova@misis.ru",
+  "om_domain": "yakupova"
+ }
+]
